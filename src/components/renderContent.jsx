@@ -26,21 +26,6 @@ export default function ContentRenderer({
         />
       );
 
-    case 'accordion':
-
-      return (
-        <Accordion
-          items={item.items}
-        />
-      );
-
-    case 'carousel':
-
-      return (
-        <Carousel
-          slides={item.slides}
-        />
-      );
 
     case 'tabs':
 
