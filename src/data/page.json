@@ -1,0 +1,143 @@
+{
+    "metadata": {
+        "path": "/home",
+        "title": "Home",
+        "description": "",
+        "canonical": "http://localhost:3000/home",
+        "openGraph": {
+            "title": "Home",
+            "description": "",
+            "url": "http://localhost:3000/home",
+            "image": "http://localhost:3000/media_16e8e9423076017008500fdae9be464eb6373f4a0.png?width=1200&format=pjpg&optimize=medium"
+        }
+    },
+    "content": [
+        {
+            "type": "accordion",
+            "items": [
+                {
+                    "title": {
+                        "tag": "P",
+                        "text": "Lorem Ipsum"
+                    },
+                    "content": {
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur volutpat consequat dui, sit amet ...",
+                        "html": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur volutpat consequat dui, sit amet ..."
+                    }
+                },
+                {
+                    "title": {
+                        "tag": "P",
+                        "text": "Lorem Ipsum"
+                    },
+                    "content": {
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur volutpat consequat dui, sit amet ...",
+                        "html": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur volutpat consequat dui, sit amet ..."
+                    }
+                },
+                {
+                    "title": {
+                        "tag": "P",
+                        "text": "Lorem Ipsum"
+                    },
+                    "content": {
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur volutpat consequat dui, sit amet ...",
+                        "html": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur volutpat consequat dui, sit amet ..."
+                    }
+                },
+                {
+                    "title": {
+                        "tag": "P",
+                        "text": "Lorem Ipsum"
+                    },
+                    "content": {
+                        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur volutpat consequat dui, sit amet ...",
+                        "html": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur volutpat consequat dui, sit amet ..."
+                    }
+                }
+            ]
+        },
+        {
+            "type": "carousel",
+            "slides": [
+                {
+                    "title": "Carousel Slide 1",
+                    "image": "./media_16e8e9423076017008500fdae9be464eb6373f4a0.png?width=750&format=png&optimize=medium",
+                    "alt": "test"
+                },
+                {
+                    "title": "",
+                    "image": "./media_134b848c697e9152f269fa3b79696b855040912ba.png?width=750&format=png&optimize=medium",
+                    "alt": ""
+                },
+                {
+                    "title": "Carousel slide 3",
+                    "image": "./media_16d5ad29b1233c7f3afaf81738c429a86f10b5560.webp?width=750&format=webp&optimize=medium",
+                    "alt": ""
+                }
+            ]
+        },
+        {
+            "type": "tabs",
+            "items": [
+                {
+                    "title": {
+                        "tag": "P",
+                        "text": "Tab Name 1"
+                    },
+                    "content": {
+                        "text": "Tab content 1",
+                        "html": "Tab <strong>content</strong> 1"
+                    }
+                },
+                {
+                    "title": {
+                        "tag": "P",
+                        "text": "Tab Name 2"
+                    },
+                    "content": {
+                        "text": "Tab content 2",
+                        "html": "Tab content 2"
+                    }
+                },
+                {
+                    "title": {
+                        "tag": "P",
+                        "text": "Tab Name 3"
+                    },
+                    "content": {
+                        "text": "Tab content 3",
+                        "html": "Tab content 3"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "heading",
+            "tag": "H3",
+            "text": "Sample title"
+        },
+        {
+            "type": "richtext",
+            "text": "Sample text",
+            "html": "<p>Sample <strong><u>text</u></strong></p>"
+        },
+        {
+            "type": "lubricant",
+            "items": [
+                {
+                    "code": "HYUNDAI_CRETA",
+                    "label": "Hyundai Creta"
+                },
+                {
+                    "code": "HONDA_CITY",
+                    "label": "Honda City"
+                },
+                {
+                    "code": "RE_CLASSIC_350",
+                    "label": "Royal Enfield"
+                }
+            ]
+        }
+    ]
+}
