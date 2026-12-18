@@ -1,6 +1,4 @@
 import React from 'react';
-import Accordion from './Accordion';
-import Carousel from './Carousel';
 import Tabs from './tabs.jsx';
 import LubricantTabs from './lubricantsTab.jsx';
 
