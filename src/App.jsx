@@ -12,18 +12,6 @@ export default function App() {
         {page.metadata.title}
       </h1>
 
-      {
-        page.content.map(
-          (item, index) => (
-
-            <RenderContent
-              key={index}
-              item={item}
-            />
-
-          )
-        )
-      }
     <ContentAdvisor />
     </div>
 
