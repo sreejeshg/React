@@ -295,6 +295,6 @@ code {
   }
 }
 
-.asset-selector-shim-container {
+[data-testid="asset-selector-shim-container"] {
   height: 100vh !important;
 }
