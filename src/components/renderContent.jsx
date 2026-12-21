@@ -1,6 +1,4 @@
 import React from 'react';
-import Tabs from './tabs.jsx';
-import LubricantTabs from './lubricantsTab.jsx';
 
 export default function ContentRenderer({
   item,
@@ -26,23 +24,6 @@ export default function ContentRenderer({
         />
       );
 
-
-    case 'tabs':
-
-      return (
-        <Tabs
-          items={item.items}
-        />
-      );
-      case 'lubricant':
-
-      return (
-        <LubricantTabs
-          items={item.items}
-        />
-      );
-
-    default:
 
       return null;
   }
