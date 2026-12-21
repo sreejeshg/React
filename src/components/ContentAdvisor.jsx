@@ -57,7 +57,7 @@ export default function ContentAdvisor() {
       <div
         ref={containerRef}
         style={{
-          minHeight: "500px",
+          height: "800px",
           border: "1px solid #ccc",
         }}
       />
