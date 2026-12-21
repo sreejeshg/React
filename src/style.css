@@ -294,3 +294,7 @@ code {
     border-right-color: var(--border);
   }
 }
+
+.asset-selector-shim-container {
+  height: 100vh !important;
+}
